@@ -1,0 +1,777 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Yeseva+One&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    outline: 0px;
+}
+
+ul,
+ol {
+    margin: 0px;
+    padding: 0px;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+    color: #222222;
+}
+
+a:hover,
+a:focus {
+    text-decoration: none;
+    color: #fff;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+span,
+img,
+ul,
+ol,
+li,
+input,
+form,
+.btn,
+.navbar,
+.breadcrumb,
+.pagination {
+    margin: 0px;
+    padding: 0px;
+    border: 0;
+}
+
+body {
+    font-family: 'Rubik', sans-serif;
+}
+
+p,
+a,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Rubik', sans-serif;
+}
+.btn_com {
+    padding: 20px 40px;
+    display: inline-block;
+    background-image: linear-gradient(to right top, #ff8117, #ffb06d);
+    color: #6c3200;
+    -webkit-transition: all linear 0.4s;
+    -moz-transition: all linear 0.4s;
+    -ms-transition: all linear 0.4s;
+    -o-transition: all linear 0.4s;
+    transition: all linear 0.4s;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+/* header start */
+header {
+}
+
+.herader_top_part {
+    background: #3f7d58;
+}
+
+.herader_top_content p {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 10px 0px;
+    padding-top: 25px;
+}
+
+.herader_top_content ul li a {
+    display: block;
+    padding: 15px 30px;
+    background-image: linear-gradient(to right top, #def9c4, #50b498);
+    color: #468585;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: lowercase;
+}
+.herader_top_content ul li a i {
+    padding-right: 10px;
+}
+.img-fluid_logo {
+    height: 100px;
+    width: 100px;
+    border-radius: 13px;
+}
+.menu_part {
+}
+
+.menu .nav-item .nav-link {
+    color: #222222;
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: uppercase;
+    padding: 0px 15px;
+}
+
+.menu .nav-item .nav-link.btn_com {
+    margin-left: 0px;
+    padding: 15px 40px;
+}
+.login_bat {
+    border: #468585 solid 2px;
+    /* background-color: #f0b71d; */
+    border-radius: 10px;
+}
+.signup_bat {
+    margin-left: 15px;
+    background-color: #50b49831;
+    border: #468585 solid 2px;
+    border-radius: 10px;
+}
+.login_bat .nav-item a {
+}
+.menu .nav-item .nav-link.active,
+.menu .nav-item:hover .nav-link {
+    color: #0c9099;
+}
+.top_right_btn {
+    border: none !important;
+    padding-top: 5px;
+    color: #fff;
+}
+
+.top_right_btn img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+/* header end */
+
+/* banner_part start */
+.banner_part {
+    /* background: url(../images/gari.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; */
+    /* background-position: 100% 100%;
+    width: 100%;
+    padding: 240px 0px; */
+}
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+.banner_content {
+}
+.banner_content h1 {
+    padding-bottom: 30px;
+}
+h1 {
+    font-size: 76px;
+    font-weight: 400;
+    color: #ffffff;
+    font-family: 'Yeseva One', serif;
+    text-transform: uppercase;
+}
+.banner_content p {
+    font-weight: 500;
+    font-size: 26px;
+    color: #fff;
+}
+p {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+.banner_extra {
+    padding: 40px;
+    /* background: #636060; */
+    border-radius: 20px;
+    position: relative;
+    bottom: -318px;
+    background-image: linear-gradient(to right top, #def9c4, #50b498);
+}
+
+/* banner_part end */
+
+/* common_heading start */
+.common_heading {
+    padding-top: 150px;
+    padding-bottom: 30px;
+}
+.common_heading h6 {
+    padding-bottom: 10px;
+    color: #fe7400;
+    font-size: 26px;
+    text-transform: uppercase;
+}
+/* common_heading start */
+
+/* blog_part start */
+.blog_part {
+    margin-top: 10px;
+    /* background: url(../images/bloge\ beg.jpg );
+    background-image: linear-gradient(to right top, #7a7c7e, #085a43); */
+    background-color: #f5f5f5;
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-size: cover;
+    /* text-align: center; */
+}
+.blog_item {
+    background: #fff;
+    padding-bottom: 20px;
+    border-radius: 5%;
+}
+.mt_30 {
+    margin-top: 30px;
+}
+.img-fluid {
+    height: 300px;
+    width: 500px;
+    border-radius: 5% 5% 0% 0%;
+}
+.img-fluid-bank {
+    height: 148px;
+    width: 227px;
+    border-radius: 5% 5% 0% 0%;
+    margin: 20px;
+    margin-left: 60px;
+}
+.img-order {
+    width: 150px;
+    height: 100px;
+    border-radius: 5% 5% 0% 0%;
+}
+.blog_item_img img {
+}
+.blog_item_cont {
+    padding: 20px 20px 0px;
+}
+.blog_item_cont small {
+    font-size: 14px;
+    font-weight: 400;
+    color: #939393;
+    padding: 10px 0px;
+}
+.blog_item_cont h4 {
+    padding-bottom: 15px;
+    line-height: 1.6;
+}
+.blog_item_cont p {
+    padding-bottom: 25px;
+}
+.blog_item_cont a {
+    font-size: 16px;
+    color: #fe7400;
+}
+.blog_extra_btn {
+    margin-top: 60px;
+    margin-bottom: 50px;
+}
+/* blog_part end */
+
+/* student_say_part start */
+.student_say_part {
+}
+h3 {
+    font-size: 36px;
+    color: #01208e;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+.student_say_slide_item {
+    padding: 30px;
+    background: #fff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.37);
+    border-radius: 10px;
+}
+.student_say_slide_item img {
+}
+.student_say_slide_item h4 {
+    font-size: 20px;
+    color: #222222;
+}
+.student_say_slide_item h6 {
+    font-size: 16px;
+    font-weight: 400;
+    color: #757575;
+}
+.student_say_slide_item span i {
+    color: #fe7400;
+    font-size: 16px;
+}
+.student_say_slide_item p {
+    padding-top: 20px;
+}
+.student_say_part .owl-carousel .owl-stage-outer {
+    overflow-x: hidden;
+    padding: 10px 0px;
+}
+/* student_say_part end */
+/* video_part atart*/
+.video_part {
+}
+.border {
+    border: #000 solid 5px;
+}
+.video_contain {
+    float: right;
+}
+/* video_part end */
+/* footer start */
+
+/* login_part start */
+.btn-primary {
+    text-align: center;
+}
+
+.btn {
+    text-align: center;
+    padding: 10px;
+}
+.login-page {
+    width: 100%;
+    height: 100vh;
+    display: inline-block;
+    display: flex;
+    align-items: center;
+}
+.sign-up-page {
+    width: 100%;
+    height: 150vh;
+    display: inline-block;
+    display: flex;
+    align-items: center;
+}
+.form-right i {
+    font-size: 100px;
+}
+/* login_part end */
+/* blog_part start */
+.video {
+    width: 350px;
+    height: 200px;
+    border-radius: 10% 10% 0% 0%;
+    padding-left: 5px;
+}
+.scarch {
+    padding: 10px;
+    background-color: #4c9c64;
+    border-radius: 10px;
+}
+.scarch-info {
+    padding: 10px;
+    background-color: #4c9c64;
+    border-radius: 10px;
+}
+.d-flex {
+    padding: 10px;
+}
+.form-control {
+    padding: 5px;
+}
+.btn-outline-success {
+    background-color: #fff;
+}
+.video_item_cont {
+    text-align: center;
+}
+.video_item_cont h4 {
+    padding-bottom: 15px;
+    line-height: 1.6;
+}
+.video_item_cont p {
+    padding-bottom: 25px;
+}
+.video_item_cont a {
+    font-size: 16px;
+    color: #fe7400;
+}
+/* blog_part end */
+/* about-part start */
+.about_pic img {
+    width: 700px;
+    height: 500px;
+    margin-left: 200px;
+    border-bottom: solid 6px #000;
+}
+.about_con {
+    text-align: center;
+    padding: 30px;
+}
+/* about-part end */
+.space {
+    text-align: center;
+}
+.ber {
+    text-align: center;
+}
+/* main_footer_part start */
+.main_footer_part {
+}
+.ft_heading {
+    font-size: 20px;
+    font-weight: 500;
+    padding-bottom: 30px;
+}
+footer {
+    margin-top: 10px;
+    background: url(../images/footer\ green.jpg);
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-size: cover;
+    padding: 0px 0px 0px;
+}
+.footer_contact {
+    color: #000;
+}
+.footer_contact_item {
+    margin-bottom: 15px;
+    color: #000;
+}
+.footer_contact_item i {
+    height: 40px;
+    width: 40px;
+    border-radius: 5px;
+    background: #138a37;
+    text-align: center;
+    font-size: 20px;
+    line-height: 40px;
+    color: #fff;
+}
+.footer_contact_item p {
+    color: #fff;
+    font-weight: 500px;
+    font-size: 18px;
+    line-height: 1.5;
+    /* background-color: #4444449c; */
+    /* border-radius: 10%; */
+}
+.footer_contact_item p.pl_40 {
+    line-height: 40px;
+}
+.footer_contact_sicon {
+    margin-top: 15px;
+}
+.footer_contact_sicon p {
+    color: #fff;
+    padding-bottom: 10px;
+}
+.footer_contact_sicon ul {
+    padding-top: 10px;
+}
+.footer-logo img {
+    width: 100px;
+    height: 130px;
+    display: block;
+}
+.footer_contact_sicon ul li a {
+    height: 35px;
+    width: 35px;
+    border-radius: 5px;
+    background: #ffffff;
+    text-align: center;
+    font-size: 20px;
+    color: #138a37;
+    margin: 10px;
+    display: block;
+    margin-top: 40px;
+}
+.footer_contact_sicon ul li a i {
+    line-height: 35px;
+}
+.footer_contact_sicon ul li:first-child a {
+    margin-left: 0;
+}
+.ft_link {
+    margin-left: 80px;
+    margin-bottom: 30px;
+    color: #000;
+}
+.ft_link ul li a {
+    display: block;
+    padding: 5px 0px;
+    color: #fff;
+}
+.ft_link ul li:first-child a {
+    padding-top: 0;
+}
+
+.copy_right_part {
+    margin-top: 40px;
+    background: #138a37;
+    padding: 15px 0px;
+}
+.copy_right_con p {
+    color: #fff;
+    font-size: 14px;
+}
+/* footer end */
+
+body {
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+.krishinet-container {
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+/* 1. Styling for the Season Radio Buttons */
+.season-btn-group .btn-check + .btn {
+    background-color: #a9565d;
+    /* Default muted red/maroon color */
+    color: white;
+    border: none;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition:
+        background-color 0.2s,
+        box-shadow 0.2s;
+    width: 100%;
+    /* Ensure full width in the grid */
+    text-align: left;
+    /* Align text to the left */
+}
+
+/* 2. Style for the SELECTED Season Radio Button */
+.season-btn-group .btn-check:checked + .btn {
+    background-color: #4caf50;
+    /* Green for selected/active state */
+    box-shadow: 0 0 0 0.25rem rgba(76, 175, 80, 0.25);
+    /* Subtle green glow */
+}
+
+.season-group-box {
+    background-color: #f0f0f0;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* 3. Calendar View Styling */
+.date-input-container {
+    min-height: 200px;
+    background-color: #e9ecef;
+    border-radius: 6px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+/* Hide default date input icon and style the input */
+input[type='date'] {
+    border: 1px solid #ced4da;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 90%;
+    /* Make the input smaller than the container */
+    text-align: center;
+}
+
+/* 4. Predicted Price Styling */
+.predicted-price-text {
+    color: #4caf50;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.predicted-price-display {
+    height: 50px;
+    background-color: #e9ecef;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #28a745;
+    /* Green color for the predicted value */
+}
+
+/* --- NEW: Floating WhatsApp Button Styles --- */
+.whatsapp-fab {
+    position: fixed;
+    /* Fixed position relative to the viewport */
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    /* WhatsApp Green */
+    color: white;
+    width: 60px;
+    /* Size of the button */
+    height: 60px;
+    border-radius: 50%;
+    /* Makes it a circle */
+    text-align: center;
+    line-height: 60px;
+    /* Centers the icon vertically */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    /* Shadow for depth */
+    font-size: 28px;
+    z-index: 1000;
+    /* Ensure it stays above other elements */
+    transition: all 0.3s ease;
+    /* Smooth transitions for hover effect */
+}
+
+.whatsapp-fab:hover {
+    background-color: #128c7e;
+    /* Darker green on hover */
+    transform: scale(1.1) rotate(5deg);
+    /* Slightly larger and rotated on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    /* Enhanced shadow */
+    cursor: pointer;
+}
+
+/* Bank page css*/
+.carousel-item {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.carousel-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+    /* Slightly lighter overlay */
+    z-index: 1;
+}
+
+.carousel-caption {
+    bottom: 50%;
+    transform: translateY(50%);
+    z-index: 2;
+}
+
+.document-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.document-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 10px;
+    color: #444;
+    /* Darker text for readability */
+}
+
+.document-list li::before {
+    content: '\f058';
+    /* Checkmark icon */
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    color: #38761d;
+    /* Primary green color */
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.loan-max-limit-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.loan-max-limit-table th,
+.loan-max-limit-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.loan-max-limit-table th {
+    background-color: #f2f2f2;
+    color: #38761d;
+    font-weight: bold;
+}
+
+/* Custom Styles for a clean, non-card look */
+body {
+    background-color: #f8f9fa;
+    /* Light background */
+    color: #212529;
+    font-family: Arial, sans-serif;
+    /* Fallback font */
+}
+
+.header-section {
+    padding: 30px 0;
+    background-color: #e9f5e9;
+    /* Light green background for header */
+    border-bottom: 3px solid #38761d;
+}
+
+.content-section {
+    padding: 40px 15px;
+}
+
+.logo-container {
+    max-width: 200px;
+    /* Max width for the logo */
+    margin: 0 auto 20px auto;
+}
+
+.logo-container img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.main-heading {
+    color: #38761d;
+    /* Green color for main heading */
+    font-weight: 700;
+}
+
+.sub-heading {
+    color: #783f04;
+    /* Brown/Earth tone color for sub-headings */
+    font-weight: 600;
+    margin-top: 20px;
+    border-left: 4px solid #783f04;
+    padding-left: 10px;
+}
+
+.info-list li {
+    margin-bottom: 10px;
+}
+
+.contact-info p {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}

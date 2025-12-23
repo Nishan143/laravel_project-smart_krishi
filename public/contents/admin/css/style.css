@@ -1,0 +1,425 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    outline: 0px;
+}
+
+img {
+    border: 0px;
+}
+
+ul,
+ol {
+    list-style-type: none;
+}
+
+p {
+    margin: 0px;
+    padding: 0px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.clr {
+    clear: both;
+}
+
+@font-face {
+    font-family: Ubuntu;
+    src: url(../fonts/Ubuntu-Regular.ttf);
+}
+
+body {
+    font-family: 'Ubuntu', sans-serif;
+    overflow-x: hidden;
+}
+
+/*header part code start*/
+.header_part {
+    background-color: #638d80;
+    padding: 4px 0px 4px;
+}
+.logo-img {
+    width: 80px;
+    height: 80px;
+    margin-left: 70px;
+}
+.top_right_btn {
+    border: none !important;
+    margin-top: 15px;
+}
+
+.top_right_btn img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.top_right_menu ul li a {
+    font-size: 14px;
+}
+
+.top_right_menu ul li a i {
+    margin-right: 5px;
+}
+
+/*content part code start*/
+.content_part {
+}
+
+.sidebar_part {
+    background-color: #32725f;
+    height: 150vh;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.user_part {
+    padding: 20px 0px 15px;
+    text-align: center;
+    border-bottom: 1px solid #17181f;
+}
+
+.user_part img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid #ddd;
+}
+
+.user_part h5 {
+    color: #ccc;
+    font-size: 15px;
+    line-height: 24px;
+    margin-top: 5px;
+    margin-bottom: 0px;
+}
+
+.user_part p {
+    font-size: 12px;
+    color: #ccc;
+    line-height: 15px;
+}
+
+.user_part p i {
+    color: green;
+}
+
+.menu {
+}
+
+.menu ul {
+    padding-left: 0px;
+}
+
+.menu ul li {
+}
+
+.menu ul li a {
+    color: #ccc;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    line-height: 40px;
+    display: block;
+    border-bottom: 1px solid #17181f;
+    padding-left: 10px;
+    transition: all linear 0.5s;
+}
+
+.menu ul li:hover a {
+    background-color: #4d6299;
+}
+
+.menu ul li a i {
+    margin-right: 5px;
+}
+
+.content {
+}
+
+.breadcumb_part {
+    background-color: #f5f5f5;
+    padding-left: 0px;
+    padding-right: 0px;
+    margin-bottom: 20px;
+}
+
+.bread ul {
+    padding: 0px;
+    margin: 0px;
+    padding-left: 15px;
+}
+
+.bread ul li {
+    float: left;
+}
+
+.bread ul li a {
+    color: #222222;
+    line-height: 45px;
+    font-size: 14px;
+    padding-right: 5px;
+    display: block;
+}
+
+.bread ul li a i {
+    padding-right: 5px !important;
+    font-size: 13px;
+}
+
+.welcome_part {
+    line-height: 30px;
+}
+
+.welcome_part p span {
+    font-weight: 700;
+}
+
+/*footer part code start*/
+.footer_part {
+    background-color: #16171d;
+}
+
+.copyright {
+}
+
+.copyright p {
+    font-size: 13px;
+    line-height: 60px;
+    display: inline-block !important;
+    color: #fff;
+}
+
+.copyright p a {
+    color: #fff;
+    font-weight: bold;
+}
+
+/*login page code star*/
+.login-page {
+    width: 100%;
+    height: 100vh;
+    display: inline-block;
+    display: flex;
+    align-items: center;
+}
+.form-right i {
+    font-size: 100px;
+}
+
+/*another code start*/
+.card_title_part {
+    color: #222222;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 3px;
+}
+
+.card_title_part i {
+    margin-right: 5px;
+}
+
+.card_button_part {
+    text-align: right;
+}
+
+.card_button_part a {
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.card_button_part a i {
+    margin-right: 5px;
+}
+
+span.req_star {
+    color: #cc0000;
+}
+
+.col_form_label {
+    font-size: 13px;
+    text-align: right;
+    font-weight: bold;
+    padding-right: 0px;
+}
+
+.form_control {
+}
+
+.btn_group_manage button {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.btn_group_manage ul li a {
+    font-size: 13px;
+}
+
+.custom_table {
+    font-size: 14px;
+}
+
+.custom_view_table {
+    font-size: 14px;
+}
+
+.custom_view_table tr td:first-child {
+    width: 29%;
+    font-weight: bold;
+    text-align: right;
+}
+
+.custom_view_table tr td:last-child {
+    width: 70%;
+    font-weight: 400;
+    text-align: left;
+}
+
+.img200 {
+    max-width: 300px;
+    max-height: 200px;
+}
+
+/* Apply custom background colors and border-radius/shadow to cards */
+.custom-card-1 {
+    background-color: #8cb6a2;
+    border: none;
+    border-radius: 12px;
+}
+
+.custom-card-2 {
+    background-color: #8cb6a2;
+    border: none;
+    border-radius: 12px;
+}
+
+.custom-card-3 {
+    background-color: #8cb6a2;
+    border: none;
+    border-radius: 12px;
+}
+
+.custom-card-4 {
+    background-color: #9bddcd;
+    border: none;
+    border-radius: 12px;
+}
+
+.custom-card-5 {
+    background-color: #9bddcd;
+    border: none;
+    border-radius: 12px;
+}
+
+/* General card styling (optional shadow) */
+.card {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    /* Light shadow */
+    border-radius: 12px;
+}
+
+/* For the chart legend dots */
+.legend-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.badge {
+    padding: 0.5em 0.8em;
+    border-radius: 15px;
+    /* More rounded pill shape */
+    font-weight: 500;
+}
+
+/* order page */
+
+.card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.text-primary {
+    /* Assuming the primary blue color for Order ID */
+    color: #007bff !important;
+}
+
+/* Tab Navigation Styling (to match the flat/underline style) */
+.custom-tabs .nav-link {
+    border: none;
+    padding-bottom: 0.5rem;
+    padding-left: 0;
+    padding-right: 0;
+    margin-right: 1.5rem;
+    border-radius: 0;
+    background-color: transparent;
+}
+
+.custom-tabs .nav-link.active {
+    border-bottom: 2px solid #007bff !important;
+    color: #007bff !important;
+}
+
+/* Table Styling */
+.custom-order-table {
+    /* Use padding to create space between rows if table-borderless is too close */
+}
+
+.custom-order-table tbody tr {
+    transition: background-color 0.2s;
+    /* subtle border for separation if needed */
+}
+
+.custom-order-table tbody tr:hover {
+    background-color: #f7f9fc;
+    /* Light hover effect */
+}
+
+/* Custom Badge Styling for Status */
+.custom-badge {
+    padding: 0.5em 1.2em;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+/* Custom Light Background Colors for Badges (Requires setting these classes in your CSS) */
+.bg-success-light {
+    background-color: #e6f6ec;
+    color: #28a745 !important;
+}
+
+/* Light Green */
+.bg-warning-light {
+    background-color: #fff8eb;
+    color: #ffc107 !important;
+}
+
+/* Light Yellow/Orange */
+.bg-danger-light {
+    background-color: #fee9e9;
+    color: #dc3545 !important;
+}
+
+/* Light Red */
+
+/* Pagination Styling */
+.pagination-sm .page-link {
+    border-radius: 8px !important;
+    margin: 0 5px;
+    border: 1px solid #dee2e6;
+    color: #6c757d;
+}
+
+.pagination-sm .page-item.active .page-link {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: white;
+}
